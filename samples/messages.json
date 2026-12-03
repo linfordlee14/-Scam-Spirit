@@ -1,0 +1,21 @@
+[
+  { "id": "sars-refund-link", "label": "scam", "expected": "LIKELY SCAM", "text": "SARS: You have a tax refund of R4,532.10 waiting. Claim now at bit.ly/sars-refund-za before it expires today." },
+  { "id": "bank-blocked", "label": "scam", "expected": "LIKELY SCAM", "text": "FNB Alert: Your account has been blocked. Verify your details immediately at https://fnb-secure-login.com to unlock it." },
+  { "id": "prize-won", "label": "scam", "expected": "LIKELY SCAM", "text": "Congratulations! You have won R50,000 in the Shoprite lucky draw. Click https://claim-prize.xyz to collect your prize." },
+  { "id": "courier-fee", "label": "scam", "expected": "LIKELY SCAM", "text": "Your parcel is on hold. Pay a R45 customs fee at https://parcel-redeliver.top to reschedule delivery." },
+  { "id": "hi-mum", "label": "scam", "expected": "LIKELY SCAM", "text": "Hi mum, this is my new number. My phone broke. Can you please pay a bill for me urgently? I will pay you back." },
+  { "id": "job-fee", "label": "scam", "expected": "LIKELY SCAM", "text": "Vacancy at Pick n Pay. No experience needed. Pay a R350 registration fee and uniform deposit to secure your job. WhatsApp 082 555 0147." },
+  { "id": "otp-request", "label": "scam", "expected": "LIKELY SCAM", "text": "This is Absa fraud department. We sent you a code. Please reply with your OTP to stop the fraudulent transaction." },
+  { "id": "voucher-payment", "label": "scam", "expected": "LIKELY SCAM", "text": "Please buy a 1Voucher for R1000 and send me the PIN. I will explain later, it is for the lawyer." },
+  { "id": "sassa-grant", "label": "scam", "expected": "LIKELY SCAM", "text": "SASSA R350 grant approved. Pay a R120 processing fee or click http://sassa-grant-apply.top/now to receive your money." },
+  { "id": "banking-details-changed", "label": "scam", "expected": "UNSURE", "text": "Good day. Please note our banking details have changed. Use the new account for today's invoice payment." },
+  { "id": "investment", "label": "scam", "expected": "LIKELY SCAM", "text": "Double your money in 7 days! Guaranteed returns of 200% on crypto. Send R2000 via eWallet to start." },
+  { "id": "capitec-lookalike", "label": "scam", "expected": "LIKELY SCAM", "text": "Capitec: your app has expired. Update now at https://capitecbnk.co.za/app" },
+  { "id": "ip-link", "label": "scam", "expected": "LIKELY SCAM", "text": "Netflix payment failed. Update card here http://192.168.12.5/billing within 24 hours." },
+  { "id": "genuine-bank-otp", "label": "genuine", "expected": "LOOKS SAFE", "text": "Your OTP is 481920. Do not share this code with anyone, not even the bank. It is valid for 5 minutes." },
+  { "id": "genuine-fnb-spend", "label": "genuine", "expected": "LOOKS SAFE", "text": "FNB: R250.00 paid from cheq acc..4821 to Woolworths on 02 Dec 18:42. Avail bal R3,120.55." },
+  { "id": "genuine-takealot", "label": "genuine", "expected": "LOOKS SAFE", "text": "Takealot: your order #84231 has been delivered. Track or review it at https://www.takealot.com/orders" },
+  { "id": "genuine-friend", "label": "genuine", "expected": "LOOKS SAFE", "text": "Hey, are we still on for the braai on Saturday? I will bring the boerewors and some cold drinks." },
+  { "id": "genuine-vodacom", "label": "genuine", "expected": "LOOKS SAFE", "text": "Vodacom: You have 1.2GB data left, valid until 31 Dec. Dial *135# to check your balance." },
+  { "id": "genuine-clinic", "label": "genuine", "expected": "LOOKS SAFE", "text": "Reminder: you have an appointment at Sunnyside Clinic on Monday 8 Dec at 09:30. Please bring your ID." }
+]

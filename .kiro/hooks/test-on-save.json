@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Run tests on save",
+      "trigger": "PostFileSave",
+      "description": "Runs the Scam Spirit test suite whenever a file in src/ or test/ is saved.",
+      "matcher": "(src|test)/.*\\.js$",
+      "action": {
+        "type": "command",
+        "command": "npm test 2>&1 | grep -E \"^# (tests|pass|fail)|^not ok\"",
+        "timeout": 120
+      }
+    }
+  ]
+}

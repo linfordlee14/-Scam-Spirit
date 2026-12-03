@@ -1,0 +1,24 @@
+{
+  "name": "scam-spirit",
+  "version": "1.0.0",
+  "description": "A scam-warning checker for South Africans.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "private": true,
+  "dependencies": {
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "tesseract.js": "^7.0.0"
+  },
+  "devDependencies": {
+    "fast-check": "^4.11.0"
+  }
+}

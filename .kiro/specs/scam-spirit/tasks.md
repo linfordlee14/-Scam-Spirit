@@ -1,0 +1,45 @@
+# Tasks: Scam Spirit
+
+Run all tests with `npm test`.
+
+- [ ] 1. Project scaffold
+  - package.json (ESM, scripts), .gitignore, .env.example, LICENSE (MIT)
+  - _Requirements: R11_
+- [ ] 2. Link and number checker (`src/links.js`)
+  - [ ] 2.1 `extractUrls`, `extractPhones`
+  - [ ] 2.2 `analyzeLinks` with local lists
+  - [ ] 2.3 Unit tests (`test/links.test.js`)
+  - [ ] 2.4 Property-based tests (`test/extract.property.test.js`)
+  - _Requirements: R4, R12_
+- [ ] 3. Translations (`src/i18n.js`)
+  - _Requirements: R3.1, R6, R7_
+- [ ] 4. Rules engine (`src/rules.js`)
+  - [ ] 4.1 Rules and scoring
+  - [ ] 4.2 `samples/messages.json` (10+ scam, 5+ genuine)
+  - [ ] 4.3 Unit tests (`test/rules.test.js`)
+  - _Requirements: R3, R12_
+- [ ] 5. LLM judge (`src/llm.js`)
+  - [ ] 5.1 Prompt, request, validator
+  - [ ] 5.2 Tests with fake `fetch`
+  - _Requirements: R5_
+- [ ] 6. Pipeline (`src/pipeline.js`)
+  - [ ] 6.1 Combine rules and LLM, normalise, safe wording
+  - [ ] 6.2 Tests (fallback, more-cautious-wins, 2 to 4 reasons, safe phrase)
+  - _Requirements: R5, R6, R7_
+- [ ] 7. OCR and Cloudinary (`src/ocr.js`)
+  - [ ] 7.1 Signed upload, OCR add-on, delete in `finally`
+  - [ ] 7.2 tesseract.js fallback
+  - [ ] 7.3 Tests with fake `fetch` (delete is always called)
+  - _Requirements: R2, R8_
+- [ ] 8. Express app (`src/app.js`, `src/server.js`)
+  - [ ] 8.1 Validation, rate limit, headers, health check
+  - [ ] 8.2 API tests
+  - _Requirements: R1, R2, R9_
+- [ ] 9. Frontend (`public/`)
+  - Ghost SVG, form, language toggle, result card, share text, image shrink
+  - _Requirements: R10, R8.3_
+- [ ] 10. Deployment and docs
+  - `render.yaml`, README, Kiro hook to run tests on save
+  - _Requirements: R11_
+- [ ] 11. Final check
+  - `npm test`, start the server, call the API with sample messages
